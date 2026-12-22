@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Thu Tran (TMT Electronic)
+#ifndef TMT_VERSION_H
+#define TMT_VERSION_H
+
+#define TMT_APP_VERSION "@TMT_VERSION@"
+#define TMT_APP_VERSION_DISPLAY "@TMT_VERSION_DISPLAY@"
+#define TMT_RELEASE_CHANNEL "@TMT_CHANNEL@"
+
+#endif

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Default state of every TMT app: the single place to change what a new install (and Reset to
+     Defaults) starts with. Anything missing here falls back to the Hub catalog's own values. -->
+<plist version="1.0">
+<dict>
+    <!-- Applies identically to every app unless overridden in apps below. -->
+    <key>common</key>
+    <dict>
+        <key>launchAtLogin</key>
+        <true/>
+        <key>enabled</key>
+        <true/>
+        <key>showIcon</key>
+        <false/>
+    </dict>
+    <!-- Per-app overrides: apps only need an entry when differing from common. -->
+    <key>apps</key>
+    <dict>
+        <!-- Pulse shows its menu bar metrics icon by default -->
+        <key>pulse</key>
+        <dict>
+            <key>showIcon</key>
+            <true/>
+        </dict>
+        <!-- On-demand tools (Sweep, Term) do not run in background or open at login -->
+        <key>sweep</key>
+        <dict>
+            <key>enabled</key>
+            <false/>
+            <key>launchAtLogin</key>
+            <false/>
+        </dict>
+        <key>term</key>
+        <dict>
+            <key>enabled</key>
+            <false/>
+            <key>launchAtLogin</key>
+            <false/>
+        </dict>
+        <!-- Cal runs in background but does not open at login -->
+        <key>cal</key>
+        <dict>
+            <key>launchAtLogin</key>
+            <false/>
+        </dict>
+    </dict>
+</dict>
+</plist>

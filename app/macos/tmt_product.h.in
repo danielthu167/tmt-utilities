@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Thu Tran (TMT Electronic)
+/* Generated from app/macos/tmt_product.h.in: modules carried by this product. */
+#ifndef TMT_PRODUCT_H
+#define TMT_PRODUCT_H
+#define TMT_WITH_PULSE @TMT_WITH_PULSE@
+#define TMT_WITH_CLIP @TMT_WITH_CLIP@
+#define TMT_WITH_SNAP @TMT_WITH_SNAP@
+#define TMT_WITH_REC @TMT_WITH_REC@
+#define TMT_WITH_MIC @TMT_WITH_MIC@
+#define TMT_WITH_CAM @TMT_WITH_CAM@
+#define TMT_WITH_WAVE @TMT_WITH_WAVE@
+#define TMT_WITH_SWEEP @TMT_WITH_SWEEP@
+#define TMT_WITH_TERM @TMT_WITH_TERM@
+#define TMT_WITH_BREAK @TMT_WITH_BREAK@
+#define TMT_WITH_CAL @TMT_WITH_CAL@
+/* 1 for the Hub (TMT Utilities): no modules, lists the installed module apps. */
+#define TMT_IS_HUB @TMT_IS_HUB@
+/* cmake/products.cmake profile: "hub" or the module id. */
+#define TMT_PRODUCT_ID "@TMT_PRODUCT@"
+/* URL scheme the app opens (CFBundleURLTypes), "" when it has none; beta has its own. */
+#define TMT_URL_SCHEME "@TMT_URL_SCHEME@"
+#endif

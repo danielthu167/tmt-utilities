@@ -1,0 +1,20 @@
+TMT Utilities
+Copyright 2026 Thu Tran (TMT Electronic)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Trademarks
+----------
+"TMT", "TMT Utilities", the TMT app names (TMT Pulse, TMT Clip, TMT Snap, TMT Sweep,
+TMT Term, TMT Rec, TMT Mic, TMT Cam, TMT Wave, TMT Break, TMT Cal) and the TMT logos and
+app icons are not licensed under the Apache License. As section 6 of the license states, it grants no
+permission to use them, except as needed to describe where the work comes from. If you
+distribute a modified version, please give it a different name and icon.
+
+Third-party software
+--------------------
+No third-party source code or libraries are bundled with or linked into the apps.
+The apps use only the operating system's own frameworks.
+
+Pillow (https://python-pillow.org) is used only as a developer tool by
+tools/brand/make_app_icon.py to generate app icons. It is not part of any build output.

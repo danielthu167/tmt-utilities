@@ -1,0 +1,29 @@
+#!/bin/sh
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Thu Tran (TMT Electronic)
+# `tmt <app> <command> …` runs a TMT app's command line, e.g.
+#   tmt snap receipt --in bill.png --copy
+# Link it onto your PATH once: ln -s "$PWD/tools/cli/tmt" ~/.local/bin/tmt
+# TMT_APPS_DIR (default /Applications) and TMT_CHANNEL=beta pick another copy of the apps.
+usage() {
+  echo "usage: tmt snap <command> [options]   (tmt snap help)" >&2
+  exit 2
+}
+[ $# -ge 1 ] || usage
+case "$1" in
+  snap) name="TMT Snap" ;;
+  *) usage ;;
+esac
+shift
+# Only a known command: anything else would start the whole app from the terminal.
+case "${1:-}" in
+  receipt|help|--help|-h) ;;
+  *) usage ;;
+esac
+[ "${TMT_CHANNEL:-prod}" = "beta" ] && name="$name Beta"
+exe="${TMT_APPS_DIR:-/Applications}/$name.app/Contents/MacOS/$name"
+if [ ! -x "$exe" ]; then
+  echo "tmt: $exe not found; install $name first" >&2
+  exit 1
+fi
+exec "$exe" "$@"

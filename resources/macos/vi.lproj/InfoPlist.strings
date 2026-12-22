@@ -1,0 +1,4 @@
+"NSAudioCaptureUsageDescription" = "Wave hiển thị dạng sóng trực tiếp của âm thanh máy Mac đang phát. Âm thanh không rời khỏi máy và không được lưu.";
+"NSMicrophoneUsageDescription" = "Rec ghi giọng nói của bạn vào video quay màn hình khi bạn bật micro. Âm thanh chỉ ở trên máy Mac của bạn.";
+"NSAppleEventsUsageDescription" = "Sweep nhờ Finder chuyển vào Thùng rác những ứng dụng bạn không tự gỡ được (ví dụ ứng dụng từ App Store). Finder sẽ hỏi mật khẩu của bạn.";
+"NSLocalNetworkUsageDescription" = "Term kết nối SSH và SFTP tới các máy trong mạng nội bộ do bạn chọn.";

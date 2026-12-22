@@ -1,0 +1,4 @@
+"NSAudioCaptureUsageDescription" = "Wave shows a live waveform of the sound your Mac is playing. Audio never leaves your Mac and is not saved.";
+"NSMicrophoneUsageDescription" = "Rec records your voice into screen recordings when you turn the microphone on. Audio stays on your Mac.";
+"NSAppleEventsUsageDescription" = "Sweep asks Finder to move apps you could not remove yourself (such as App Store apps) to the Trash. Finder asks for your password.";
+"NSLocalNetworkUsageDescription" = "Term connects over SSH and SFTP to hosts on your local network that you choose.";
